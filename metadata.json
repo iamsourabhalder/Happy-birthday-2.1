@@ -1,0 +1,8 @@
+{
+  "name": "Remix Birthday Box",
+  "description": "Interactive birthday gift box surprise with animated opening, floating confetti, celebratory Happy Birthday reveal, sound effects, and background birthday music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

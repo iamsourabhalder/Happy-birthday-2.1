@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Birthday Box</string>
+    <string name="tap_to_open_title">A Surprise Awaits</string>
+    <string name="tap_to_open_hint">Tap the gift box to open</string>
+    <string name="opening_surprise">Opening your surprise…</string>
+    <string name="happy_birthday_headline">Happy Birthday!</string>
+    <string name="happy_birthday_subtitle">Wishing you a day filled with joy, laughter, and unforgettable moments.</string>
+    <string name="action_open_again">Open Again</string>
+    <string name="action_more_confetti">More Confetti</string>
+    <string name="audio_playing_label">Birthday Song</string>
+    <string name="audio_paused_label">Music Paused</string>
+    <string name="cd_gift_box_closed">Closed birthday gift box, tap to open</string>
+    <string name="cd_gift_box_opened">Opened birthday gift box</string>
+    <string name="cd_toggle_music_pause">Pause birthday music</string>
+    <string name="cd_toggle_music_play">Play birthday music</string>
+    <string name="cd_birthday_cake">Illustrated festive birthday cake with glowing candles</string>
+</resources>
