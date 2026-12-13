@@ -2,13 +2,15 @@ download apk
 
 https://iamsourabhalder.github.io/Happy-birthday-2.1/app/src/app-debug.apk
 
+[Link Text](https://www.sourabhalder.eu.org)
+[Link Text](https://iamsourabhalder.github.io/Happy-birthday-2.1/app/src/app-debug.apk)
 
 🚀 Project Name Happy birthday app
 A brief, compelling description of what your project does and why it is useful. Keep it concise and easy to understand for first-time visitors.
 
 📥 Download
 Get the latest version of Project Name for your operating system below:
-
+[Link Text](https://example.com)
 ⬇️ Download Latest Release (All Platforms)
 Direct Platform Downloads
 Platform	Download Link	Architecture
