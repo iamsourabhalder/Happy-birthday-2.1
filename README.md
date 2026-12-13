@@ -47,3 +47,6 @@ Push to the branch (git push origin feature/YourFeature).
 Open a Pull Request.
 📄 License
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+![Image Alt](image_url)
+![Image Alt](https://github.com/iamsourabhalder/Happy-birthday-2.1/blob/cd1ca48543d0061cae3cb64de7f27f8159aea5c0/img/B1.jpg)
